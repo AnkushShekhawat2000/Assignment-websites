@@ -75,7 +75,7 @@ export default function ElementRenderer({ element, setSelectedId, updateElement 
       )}
 
       {element.type === "div" && (
-        <div style={{ width: "100%", height: "100%", background:"red", ...element.styles }} />
+        <div style={{ width: "100%", height: "100%", backgroundColor:"red", ...element.styles }} />
       )}
     </div>
   );

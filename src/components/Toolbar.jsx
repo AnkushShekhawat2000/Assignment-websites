@@ -9,9 +9,6 @@ export default function Toolbar({ addElement, undo, redo, canUndo, canRedo }) {
       <button onClick={() => addElement("button")}>Add Button</button>
       <button onClick={() => addElement("image")}>Add Image</button>
       <button onClick={() => addElement("div")}>Add Box</button>
-      <hr />
-      <button onClick={undo} disabled={!canUndo}>Undo</button>
-      <button onClick={redo} disabled={!canRedo}>Redo</button>
     </div>
   );
 }

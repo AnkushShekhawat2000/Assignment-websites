@@ -44,7 +44,7 @@ const addElement = (type) => {
   return (
     <div style={{ display: "flex", width:"100vw", height: "100vh", fontFamily: "Arial" }}>
 
-      <div style={{ width: "20%", borderRight: "1px solid #ddd", padding: "10px" }}>
+      <div style={{ width: "10%", borderRight: "1px solid #ddd", padding: "10px" }}>
         <Toolbar addElement={addElement} />
       </div>
 
@@ -58,7 +58,7 @@ const addElement = (type) => {
         />
       </div>
 
-      <div style={{ width: "30%", padding: "5px" }}>
+      <div style={{ width: "20%", padding: "5px" }}>
         <Inspector element={selectedElement} updateElement={updateElement} />
       </div>
     </div>
